@@ -1,0 +1,49 @@
+# Python cache & build
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.env
+.env.docker
+.venv
+env/
+venv/
+ENV/
+
+# Logs & temp files
+*.log
+*.tmp
+*.swp
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VSCode & IDE settings
+.vscode/
+.idea/
+
+# OS system files
+.DS_Store
+Thumbs.db
+
+# Playwright / browser automation
+playwright/.cache/
+playwright/.report/
+test-results/
+
+# Redis / local db dumps (if any)
+dump.rdb
+*.sqlite3
+
+# Crawler output
+app/tools/crawler/out/
+out/
+
+models/
+logs/
